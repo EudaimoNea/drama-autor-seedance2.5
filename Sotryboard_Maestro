@@ -1,0 +1,65 @@
+# STORYBOARD MAESTRO FULL REGISTRO — EL AUTOR DE LA VIDA
+
+**Proyecto:** *El autor de tu vida*  
+**Basado en:** Poema original del autor y Story Bible bloqueado (`SKILL.md`)  
+**Modelo de Generación:** Seedance 2.5 (resolución 1080p / 4K nativa, multirreferencia)  
+**Duración Estimada:** 120 segundos (2 minutos)  
+**Música y Acústica:** Violonchelo solo (Andrés) y Violín (Alicia)  
+**Assets Visuales de Referencia:** Carpeta `imagenes_higgsfield/` (`Alicia_V2.png`, `Andrés_V2.png`, `TeatroColón_V1.png`, capas de detalle y texturas).
+
+---
+
+## RESUMEN DE LA ESTRUCTURA
+
+- **Acto I (00:00 - 00:30):** El despertar del eco. Establecimiento del Teatro Colón vacío, refugio de Andrés, y el salto al teatro lleno por la poesía.
+- **Acto II (00:30 - 01:35):** El lenguaje sin cuerpo y el tríptico (Ciega / Sorda / Muda). La carta prohibida y la tensión entre el autor y la musa.
+- **Acto III (01:35 - 02:00):** La confrontación, el temblor de la verdad, el beso de adiós y el apagado final del teatro.
+
+---
+
+## MATRIZ DE PLANOS Y SECUENCIA (SEGUNDO A SEGUNDO)
+
+### ACTO I: EL DESPERTAR DEL ECO (Versos 1 - 3)
+
+| Plano | Timecode | Verso / Acción | Registro | Óptica y Cámara | Iluminación (70/20/10) | Arte y Escenografía | Audio |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **01** | 00:00 - 00:08 | *"Cuando te escucho recitar siento que me hablas a mí..."* | **A** (Realidad) | 24mm (84°), gran angular. Push-in lento hacia el escenario. | 70% oscuridad índigo en butacas. 20% luz ámbar de bombilla de servicio. 10% reflejo dorado en molduras. | Teatro Colón vacío (`TeatroColón_V1.png`). Polvo suspendido en el haz. | Voz en off de Alicia (íntima, reverberación sala vacía). Violonchelo grave (Andrés). |
+| **02** | 00:08 - 00:23 | *NEW: Andrés introducido en el refugio teatral — shot continuous 15s, Registro A, interacción Alicia/Andrés.* | **A** (Realidad) | 50mm (47°), plano medio fijo, íntimo close-up con profundidad de campo reducida. | Luz lateral cálida de lámpara oculta cámara-left, recortando el perfil. | Butaca de terciopelo burgundy del salón. Andrés sentado, libreta sobre regazo. Interacción sutil con reflejo/emergencia de Alicia. | Continúa voz de Alicia. Nota sostenida de violonchelo. |
+| **03** | 00:23 - 00:35 | *"Pero yo siento que declamas tus poemas solo para a mí."* | **B** (Poesía) | 35mm (63°), plano general simétrico desde el fondo del salón. | Arañas de Murano con oro líquido encendidas. Spotlight blanco sobre el escenario. | Salón lleno de público con siluetas elegantes. Alicia (`Alicia_V2.png`) en escena. | Entra violín agudo de Alicia dialogando con el violonchelo. |
+
+---
+
+### ACTO II: EL LENGUAJE SIN CUERPO Y EL TRÍPTICO (Versos 4 - 18)
+
+| Plano | Timecode | Verso / Acción | Registro | Óptica y Cámara | Iluminación (70/20/10) | Arte y Escenografía | Audio |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **04** | 00:30 - 00:40 | *"Soy el cuerpo del verbo ser que habita en tu voz;"* | **B** (Poesía) | 85mm (29°), plano medio corto de Alicia en el escenario. | Spotlight cálido frontal. Fondo a negro puro. | Atril, micrófono vintage, telón borgoña. | Violín solista marcando el compás. |
+| **05** | 00:40 - 00:50 | *"Soy el eco del verso que tu boca masculla en silencio;"* | **A** (Realidad) | 50mm, primer plano de Andrés (`Andrés_V2.png`). | Penumbra azulada con reflejo dorado en las perlas del cuello y sombrero. | Butaca del salón. Andrés toca las rosas de su solapa. | El violonchelo imita el eco del violín. |
+| **06** | 00:50 - 01:00 | *"Soy la lengua mutilada que paladeas en cada estrofa."* | **C** (Melancolía) | 100mm (18°), primer plano cerrado a las manos escribiendo. | Lámpara ámbar de mesa, sombras verdes-teal en esquinas. | Escritorio de madera, tres filas de perlas (`layer-z3`) en encuadre. | Sonido de pluma rascando papel, suspiro. |
+| **07** | 01:00 - 01:08 | *"Escribo mi réplica en una carta que jamás te enviaré..."* | **C** (Melancolía) | 50mm, plano medio de Andrés doblando la página. | Humo fino de cigarrillo cruzando luz verde-teal. | Camerino privado. | Silencio de voz; cruje el papel de la carta. |
+| **08** | 01:08 - 01:15 | *"Estás ciega como una niña inocente del mal;"* *(Ciega)* | **B** (Poesía) | 135mm macro (12°), primer plano absoluto a los ojos. | Luz frontal suave que resalta la **lágrima de cristal** (`layer-z1`). | Fondo dorado bokeh de Murano. | Corte seco en música; acorde tenso de violín. |
+| **09** | 01:15 - 01:22 | *"Estás sorda como una pared de arena y de sal;"* *(Sorda)* | **B** (Poesía) | Macro, perfil de la oreja y cuello con arete de perla. | Rake lateral dorado sobre la mandíbula. | Textura del encaje del vestido de Alicia. | Violín agudo sostenido. |
+| **10** | 01:22 - 01:30 | *"Estás muda como una estatua de piedra al sol."* *(Muda)* | **B** (Poesía) | Macro, primer plano estricto a los labios pintados de rojo borgoña (`Alicia_V2.png`). | Spotlight frontal uniforme sobre los labios cerrados. | Fondo borgoña difuso. | Silencio absoluto de la voz en off por un segundo. |
+
+---
+
+### ACTO III: EL ADIÓS Y LA CONDENA (Versos 19 - 27)
+
+| Plano | Timecode | Verso / Acción | Registro | Óptica y Cámara | Iluminación (70/20/10) | Arte y Escenografía | Audio |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **11** | 01:30 - 01:40 | *"Me invocas silente... / Me prometes que yo no soy el autor de tu vida"* | **B** (Poesía) | 50mm, plano americano de Alicia en escena. | Spotlight cenital creando un halo dramático. | Centro del escenario. Mirada distante al horizonte. | Retoma voz en off con tono definitivo. |
+| **12** | 01:40 - 01:50 | *"Pero yo puedo arrancarme la verdad de los labios... sin que me tiemblen los dientes"* | **A** (Realidad) | 85mm, primer plano de Andrés con **ojos irritados y lágrimas abundantes** (`layer-z1-ojos-irritados`). | Bombilla parpadeando levemente. | Butaca del salón. Andrés estruja la libreta. | Violonchelo alcanza su nota más desgarradora. |
+| **13** | 01:50 - 02:00 | *"Me besas en la boca diciendo adiós para siempre..."* (Cierre) | **A / B Mix** | 35mm, plano secuencia final: Alicia baja y besa a Andrés. | Las arañas de Murano se funden a negro; solo queda la bombilla de servicio. | Frontera entre escenario y salón. | Violín y violonchelo colisionan en acorde final seco. |
+
+---
+
+## PLAN DE EVALUACIÓN Y DESARROLLO (PRÓXIMOS PASOS)
+
+1. **Fase de Animación por Platos (Seedance 2.5):**
+   - Generar clips de 10-15s para los Planos Clave (Plano 01 Teatro, Plano 03 Salón con personajes, Plano 08 Tríptico Ciega/Sorda/Muda, Plano 12 Andrés llorando).
+   - Usar las imágenes generadas (`Alicia_V2`, `Andrés_V2`, `TeatroColón_V1`) como referencia de primer fotograma (`first_frame_image`).
+2. **Fase de Audio y Doblaje:**
+   - Grabar formalmente los 120 segundos de voz en off con la modulación pausada y teatral.
+   - Generar/componer las pistas de Violonchelo (Andrés) y Violín (Alicia) según los momentos indicados.
+3. **Fase de Montaje Final:**
+   - Ensamblar los planos respetando los cortes secos entre registros (A, B, C) sin fundidos cruzados, asegurando que el ritmo de montaje coincida con el compás de los tercetos.
